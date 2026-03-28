@@ -1,0 +1,9 @@
+* text=auto
+Dockerfile text eol=lf
+Makefile text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.pug text eol=lf
+*.sql text eol=lf

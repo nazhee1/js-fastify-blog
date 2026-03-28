@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+node_modules/
+.npm-cache/
+build/
+dist/
+tmp/
+temp/
+.env
+*.sqlite
